@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/values/themes.xml -->
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">@color/my_app_primary</item>
+        <item name="colorPrimaryDark">@color/my_app_primary_dark</item>
+        <item name="colorAccent">@color/my_app_accent</item>
+    </style>
+</resources>
